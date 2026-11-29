@@ -21,7 +21,7 @@ python3 render.py   # regenerate entry.png from stories.json
 python3 main.py     # copy entry.png to /output/entry.png
 ```
 
-`render.py` uses Python and Pillow to draw the image from `stories.json`. Both programs run without network access; rendering is deterministic. `entry.png` is 1024×1024 and under 1 MiB.
+`render.py` draws `stories.json` with Python and Pillow, producing a deterministic 1024×1024 PNG under 1 MiB. Both it and `main.py` run without network access.
 
 ## Verify
 
