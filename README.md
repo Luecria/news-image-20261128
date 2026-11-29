@@ -8,7 +8,7 @@ A newspaper front page summarising Saturday 28 November 2026 in one image: 48 st
 
 ## Layout
 
-Stories use an 11.75pt font in three justified columns, ending 8px above the footer rule. Red CLAIM tags mark unconfirmed reports. The three leads cover the record Russia–Ukraine drone exchange overnight, the biggest US bank failure in over two years, and the Israeli strike that killed two MSF staff in Gaza.
+Stories use an 11.75pt font across three justified columns that end 8px above the footer rule. Unconfirmed reports carry red CLAIM tags. The three leads cover the record Russia–Ukraine drone exchange overnight, the biggest US bank failure in over two years, and the Israeli strike that killed two MSF staff in Gaza.
 
 `main.py` is the program/v1 entry point. It copies `entry.png` to `/output/entry.png`.
 
