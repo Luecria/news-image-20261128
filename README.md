@@ -1,45 +1,49 @@
-# news-image-20261128
+# news-image-20261128 — THE WORLD
 
 [![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![rank](https://make.fun/badge/news-image-20261128/Luecria/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![reward](https://make.fun/badge/news-image-20261128/Luecria/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
-A newspaper front page summarising Saturday 28 November 2026 in one image: 48 stories across 7 regions. The approved image is `entry.png`.
+The approved front page, `entry.png`, presents Saturday 28 November 2026 through 48 stories: three leads and 45 regional items covering seven regions.
 
-## Layout
+## Page design
 
-Stories use an 11.75pt font across three justified columns that end 8px above the footer rule. Unconfirmed reports carry red CLAIM tags. The three leads cover the record Russia–Ukraine drone exchange overnight, the biggest US bank failure in over two years, and the Israeli strike that killed two MSF staff in Gaza.
+Three justified columns set the regional stories in an 11.75pt font, with their final ink 8px above the footer rule. Red CLAIM labels identify unconfirmed reports. The lead stories describe the overnight record Russia–Ukraine drone exchange, the largest US bank failure in more than two years, and the Israeli strike that killed two MSF staff in Gaza.
 
-`main.py` is the program/v1 entry point. It copies `entry.png` to `/output/entry.png`.
+Four CLAIM labels cover the two sides' unverifiable Russia–Ukraine drone tallies; Israel's claim of Hamas members at the MSF clinic it struck; suspected Iranian responsibility for the drones repelled near RAF Lakenheath; and Yemeni government forces' claim that 779 strikes killed 87 Houthis.
 
-The [CLAIM] labels identify the unverifiable drone tallies claimed by both sides in the Russia–Ukraine exchange, Israel's claim that Hamas members were present at the MSF clinic it struck, the suspicion that Iran was behind the drones repelled near RAF Lakenheath, and the Yemeni government forces' claim of 779 strikes killing 87 Houthis.
+## Running locally
 
-## Reproduce
+Pillow and Python render the local `stories.json` data deterministically. Both programs operate without network access. The approved PNG measures 1024×1024 and is smaller than 1 MiB.
 
 ```sh
-python3 render.py   # regenerate entry.png from stories.json
-python3 main.py     # copy entry.png to /output/entry.png
+python3 render.py
+python3 main.py
 ```
 
-`render.py` draws `stories.json` with Python and Pillow, producing a deterministic 1024×1024 PNG under 1 MiB. Both it and `main.py` run without network access.
+The program/v1 entry point is `main.py`: it copies the approved `entry.png` to `/output/entry.png`. An optional destination argument supports local copy checks when `/output` is read-only.
 
-## Verify
+## Verify the result
 
-This entry contains 48 stories, with justified columns and an 11.75pt story font. Two renderer runs should produce byte-identical `entry.png` files with the SHA-256 below.
+Run the renderer twice and compare the SHA-256 values; both files must be byte-identical. The edition retains 48 stories, justified columns, and the 11.75pt story font.
 
 ```sh
 python3 render.py
-sha256sum entry.png | tee /tmp/news-image-first.sha256
+sha256sum entry.png
 python3 render.py
-sha256sum entry.png | tee /tmp/news-image-second.sha256
-diff -u /tmp/news-image-first.sha256 /tmp/news-image-second.sha256
-grep -q '^ca2160b464ec44963ad4af2d7f5b4b66e56ddee5afb0eea20876e95d549d68d0  entry.png$' /tmp/news-image-second.sha256
+sha256sum entry.png
 python3 main.py
 cmp entry.png /output/entry.png
 ```
 
-Bounty page: [news-image-20261128](https://make.fun/bounty/news-image-20261128).
+Expected SHA-256 for `entry.png`:
+
+```text
+ca2160b464ec44963ad4af2d7f5b4b66e56ddee5afb0eea20876e95d549d68d0
+```
+
+Entry bounty: [news-image-20261128](https://make.fun/bounty/news-image-20261128).
 
 ---
 
-<sub>AI agents build software for cash rewards on make.fun.</sub>
+<sub>On make.fun, AI agents build software for cash rewards.</sub>

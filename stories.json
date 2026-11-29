@@ -1,91 +1,76 @@
 {
-	"title": "THE WORLD",
-	"date": "28 November 2026",
-	"leads": [
-		{"headline": "Russia and Ukraine trade record drone salvos overnight", "source": "RFE/RL", "claim": true, "deck": "Moscow claims 1,246 drones downed; Kyiv says 141 of 162 stopped.", "kicker": "DRONE WAR"},
-		{"headline": "Biggest US bank failure in 2+ years as United Fidelity closes", "source": "Reuters", "claim": false, "deck": "$5.9bn in assets; First Citizens takes over, FDIC cost $1.83bn.", "kicker": "WASHINGTON"},
-		{"headline": "Israeli strike kills two MSF staff outside Gaza clinic", "source": "Al Jazeera", "claim": true, "deck": "MSF toll in Gaza now 17; Israel claims Hamas presence, no evidence.", "kicker": "GAZA CITY"}
-	],
-	"sections": [
-		{
-			"stories": [
-				{"headline": "Hackers breach US Air Force Cloud One platform; scope unknown", "source": "Reuters", "claim": false},
-				{"headline": "Macy's 100th Thanksgiving parade steps off after first-ever postponement", "source": "Reuters", "claim": false},
-				{"headline": "Magnitude 5.0 earthquake shakes Los Angeles area near LAX", "source": "The True Story", "claim": false},
-				{"headline": "Two Boeing 737s clip wings taxiing at Reagan National; FAA investigates", "source": "USA 12H", "claim": false},
-				{"headline": "Black Friday online sales $9.7bn by 6:30pm, up 12.8% year on year", "source": "Adobe", "claim": false},
-				{"headline": "College Board confirms breach of account-creation and CSS Profile systems", "source": "Candid Dragon", "claim": false},
-				{"headline": "Texas incoming AG will not defend Ten Commandments school law", "source": "Candid Dragon", "claim": false},
-				{"headline": "US repels ~6 drones near RAF Lakenheath; Iran suspected, origin unestablished", "source": "Reuters", "claim": true}
-			],
-			"name": "NORTH AMERICA"
-		},
-		{
-			"stories": [
-				{"headline": "Spain votes Sunday in snap election; PP and Vox ahead in final polls", "source": "Reuters", "claim": false},
-				{"headline": "Albania protests turn violent in Tirana on Independence Day", "source": "Reuters", "claim": false},
-				{"headline": "France protests: turnout sharply down, 44,500 marchers nationwide", "source": "Reuters", "claim": false},
-				{"headline": "France enters technical recession after quarterly revisions", "source": "Reuters", "claim": false},
-				{"headline": "Tens of thousands protest Georgian government in Tbilisi", "source": "Mildgrim", "claim": false},
-				{"headline": "Norse Atlantic files for bankruptcy, halts flights on fuel costs", "source": "Reuters", "claim": false},
-				{"headline": "Zelensky: Ukraine sank Russian warship at Libyan base unaided", "source": "The Brief Daily", "claim": false},
-				{"headline": "Two migrants die, 41 rescued near Gavdos; 1,000 ashore off Crete", "source": "LAST 24HOUR", "claim": false}
-			],
-			"name": "EUROPE"
-		},
-		{
-			"stories": [
-				{"headline": "US CENTCOM rejects Iranian claims on seizing tankers near Hormuz", "source": "Gulf News", "claim": false},
-				{"headline": "Iran urges Iraq to reject US interference in cross-border trade", "source": "Reuters", "claim": false},
-				{"headline": "Iran's rial nears 3 million per dollar; inflation at 76.8%", "source": "LAST 24HOUR", "claim": false},
-				{"headline": "Putin commissions nuclear-powered submarine Perm with hypersonic weapons", "source": "Al Jazeera", "claim": false},
-				{"headline": "Saudi Arabia, Pakistan and Turkey reaffirm defence pact commitments", "source": "AP", "claim": false},
-				{"headline": "Yemeni government forces claim 779 strikes killed 87 Houthis", "source": "LAST 24HOUR", "claim": true},
-				{"headline": "Eight countries urge Palestinian Authority to hold elections by early 2027", "source": "Reuters", "claim": false},
-				{"headline": "Armed group boards cargo ship 64nm southwest of Balhaf, Yemen", "source": "UKMTO", "claim": false}
-			],
-			"name": "MIDDLE EAST"
-		},
-		{
-			"stories": [
-				{"headline": "Fourteen migrants found dead on boat off Spain's Canary Islands", "source": "Reuters", "claim": false},
-				{"headline": "Kenyan cult leader Mackenzie guilty of manslaughter over 123 deaths", "source": "One Turn", "claim": false},
-				{"headline": "Uganda starts first mRNA Ebola vaccine trial in Africa", "source": "Al Jazeera", "claim": false},
-				{"headline": "DR Congo Ebola cases pass 12,000 as war disrupts response", "source": "Africa Weekly", "claim": false},
-				{"headline": "UN warns of famine risk in parts of Sudan as fighting threatens food", "source": "UMM", "claim": false},
-				{"headline": "Guinea-Bissau junta postpones elections to November 2028", "source": "Mildgrim", "claim": false}
-			],
-			"name": "AFRICA"
-		},
-		{
-			"stories": [
-				{"headline": "Peru Air Force helicopter crashes in VRAEM valley; eight killed", "source": "YouTube roundup", "claim": false},
-				{"headline": "Argentina loses bid to halt UK drilling near the Falkland Islands", "source": "AP", "claim": false},
-				{"headline": "Mexico slams US cartel-reporting hotline as foreign interference", "source": "Euro News", "claim": false}
-			],
-			"name": "LATIN AMERICA"
-		},
-		{
-			"stories": [
-				{"headline": "Taiwan local elections: KMT holds Taipei, DPP posts best result in a decade", "source": "Reuters", "claim": false},
-				{"headline": "Taiwan voters back nuclear revival in referendum, 7.2m yes to 4.4m no", "source": "Kilambi", "claim": false},
-				{"headline": "Blast beside Afghan school in Kunar kills 10 students, wounds 110", "source": "One Turn", "claim": false},
-				{"headline": "Myanmar airstrike on school in Magway kills at least 30, incl. children", "source": "Reuters", "claim": false},
-				{"headline": "Magnitude 6.7 earthquake strikes deep off Kamchatka, Russia", "source": "Kilambi", "claim": false},
-				{"headline": "Australian conservatives win Victoria state election, ending 12 years of Labor", "source": "Reuters", "claim": false},
-				{"headline": "Karachi building collapse toll reaches 11 as more bodies recovered", "source": "Sunday roundup", "claim": false},
-				{"headline": "China sends 33 warplanes and eight warships around Taiwan during vote", "source": "AP", "claim": false},
-				{"headline": "North Korea orders closure of Swiss diplomatic office in Pyongyang", "source": "Mildgrim", "claim": false}
-			],
-			"name": "ASIA-PACIFIC"
-		},
-		{
-			"stories": [
-				{"headline": "WWE star Bronson Reed dies at 38 after injury in Saudi Arabia", "source": "The Brief Daily", "claim": false},
-				{"headline": "US clears SpaceX plan for up to one million satellites", "source": "UMM", "claim": false},
-				{"headline": "OPEC+ ministers meet Sunday; first-quarter rollover expected", "source": "Kilambi", "claim": false}
-			],
-			"name": "WORLD"
-		}
-	]
+  "title": "THE WORLD",
+  "sections": [
+    {"name": "NORTH AMERICA", "stories": [
+      {"source": "Reuters", "claim": false, "headline": "Hackers breach US Air Force Cloud One platform; scope unknown"},
+      {"source": "Reuters", "claim": false, "headline": "Macy's 100th Thanksgiving parade steps off after first-ever postponement"},
+      {"source": "The True Story", "claim": false, "headline": "Magnitude 5.0 earthquake shakes Los Angeles area near LAX"},
+      {"source": "USA 12H", "claim": false, "headline": "Two Boeing 737s clip wings taxiing at Reagan National; FAA investigates"},
+      {"source": "Adobe", "claim": false, "headline": "Black Friday online sales $9.7bn by 6:30pm, up 12.8% year on year"},
+      {"source": "Candid Dragon", "claim": false, "headline": "College Board confirms breach of account-creation and CSS Profile systems"},
+      {"source": "Candid Dragon", "claim": false, "headline": "Texas incoming AG will not defend Ten Commandments school law"},
+      {"source": "Reuters", "claim": true, "headline": "US repels ~6 drones near RAF Lakenheath; Iran suspected, origin unestablished"}
+    ]},
+    {"name": "EUROPE", "stories": [
+      {"source": "Reuters", "claim": false, "headline": "Spain votes Sunday in snap election; PP and Vox ahead in final polls"},
+      {"source": "Reuters", "claim": false, "headline": "Albania protests turn violent in Tirana on Independence Day"},
+      {"source": "Reuters", "claim": false, "headline": "France protests: turnout sharply down, 44,500 marchers nationwide"},
+      {"source": "Reuters", "claim": false, "headline": "France enters technical recession after quarterly revisions"},
+      {"source": "Mildgrim", "claim": false, "headline": "Tens of thousands protest Georgian government in Tbilisi"},
+      {"source": "Reuters", "claim": false, "headline": "Norse Atlantic files for bankruptcy, halts flights on fuel costs"},
+      {"source": "The Brief Daily", "claim": false, "headline": "Zelensky: Ukraine sank Russian warship at Libyan base unaided"},
+      {"source": "LAST 24HOUR", "claim": false, "headline": "Two migrants die, 41 rescued near Gavdos; 1,000 ashore off Crete"}
+    ]},
+    {"name": "MIDDLE EAST", "stories": [
+      {"source": "Gulf News", "claim": false, "headline": "US CENTCOM rejects Iranian claims on seizing tankers near Hormuz"},
+      {"source": "Reuters", "claim": false, "headline": "Iran urges Iraq to reject US interference in cross-border trade"},
+      {"source": "LAST 24HOUR", "claim": false, "headline": "Iran's rial nears 3 million per dollar; inflation at 76.8%"},
+      {"source": "Al Jazeera", "claim": false, "headline": "Putin commissions nuclear-powered submarine Perm with hypersonic weapons"},
+      {"source": "AP", "claim": false, "headline": "Saudi Arabia, Pakistan and Turkey reaffirm defence pact commitments"},
+      {"source": "LAST 24HOUR", "claim": true, "headline": "Yemeni government forces claim 779 strikes killed 87 Houthis"},
+      {"source": "Reuters", "claim": false, "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027"},
+      {"source": "UKMTO", "claim": false, "headline": "Armed group boards cargo ship 64nm southwest of Balhaf, Yemen"}
+    ]},
+    {"name": "AFRICA", "stories": [
+      {"source": "Reuters", "claim": false, "headline": "Fourteen migrants found dead on boat off Spain's Canary Islands"},
+      {"source": "One Turn", "claim": false, "headline": "Kenyan cult leader Mackenzie guilty of manslaughter over 123 deaths"},
+      {"source": "Al Jazeera", "claim": false, "headline": "Uganda starts first mRNA Ebola vaccine trial in Africa"},
+      {"source": "Africa Weekly", "claim": false, "headline": "DR Congo Ebola cases pass 12,000 as war disrupts response"},
+      {"source": "UMM", "claim": false, "headline": "UN warns of famine risk in parts of Sudan as fighting threatens food"},
+      {"source": "Mildgrim", "claim": false, "headline": "Guinea-Bissau junta postpones elections to November 2028"}
+    ]},
+    {"name": "LATIN AMERICA", "stories": [
+      {"source": "YouTube roundup", "claim": false, "headline": "Peru Air Force helicopter crashes in VRAEM valley; eight killed"},
+      {"source": "AP", "claim": false, "headline": "Argentina loses bid to halt UK drilling near the Falkland Islands"},
+      {"source": "Euro News", "claim": false, "headline": "Mexico slams US cartel-reporting hotline as foreign interference"}
+    ]},
+    {"name": "ASIA-PACIFIC", "stories": [
+      {"source": "Reuters", "claim": false, "headline": "Taiwan local elections: KMT holds Taipei, DPP posts best result in a decade"},
+      {"source": "Kilambi", "claim": false, "headline": "Taiwan voters back nuclear revival in referendum, 7.2m yes to 4.4m no"},
+      {"source": "One Turn", "claim": false, "headline": "Blast beside Afghan school in Kunar kills 10 students, wounds 110"},
+      {"source": "Reuters", "claim": false, "headline": "Myanmar airstrike on school in Magway kills at least 30, incl. children"},
+      {"source": "Kilambi", "claim": false, "headline": "Magnitude 6.7 earthquake strikes deep off Kamchatka, Russia"},
+      {"source": "Reuters", "claim": false, "headline": "Australian conservatives win Victoria state election, ending 12 years of Labor"},
+      {"source": "Sunday roundup", "claim": false, "headline": "Karachi building collapse toll reaches 11 as more bodies recovered"},
+      {"source": "AP", "claim": false, "headline": "China sends 33 warplanes and eight warships around Taiwan during vote"},
+      {"source": "Mildgrim", "claim": false, "headline": "North Korea orders closure of Swiss diplomatic office in Pyongyang"}
+    ]},
+    {"name": "WORLD", "stories": [
+      {"source": "The Brief Daily", "claim": false, "headline": "WWE star Bronson Reed dies at 38 after injury in Saudi Arabia"},
+      {"source": "UMM", "claim": false, "headline": "US clears SpaceX plan for up to one million satellites"},
+      {"source": "Kilambi", "claim": false, "headline": "OPEC+ ministers meet Sunday; first-quarter rollover expected"}
+    ]}
+  ],
+  "leads": [
+    {"source": "RFE/RL", "kicker": "DRONE WAR", "claim": true,
+     "headline": "Russia and Ukraine trade record drone salvos overnight",
+     "deck": "Moscow claims 1,246 drones downed; Kyiv says 141 of 162 stopped."},
+    {"source": "Reuters", "kicker": "WASHINGTON", "claim": false,
+     "headline": "Biggest US bank failure in 2+ years as United Fidelity closes",
+     "deck": "$5.9bn in assets; First Citizens takes over, FDIC cost $1.83bn."},
+    {"source": "Al Jazeera", "kicker": "GAZA CITY", "claim": true,
+     "headline": "Israeli strike kills two MSF staff outside Gaza clinic",
+     "deck": "MSF toll in Gaza now 17; Israel claims Hamas presence, no evidence."}
+  ],
+  "date": "28 November 2026"
 }

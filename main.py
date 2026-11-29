@@ -1,23 +1,27 @@
 #!/usr/bin/env python3
-"""Deliver the approved local PNG to the requested program/v1 destination."""
+"""Copy the approved newspaper PNG to the program/v1 image location."""
 
-from argparse import ArgumentParser as CommandParser
-from pathlib import Path as FilePath
-from shutil import copyfile as transfer_bytes
-
-
-def deliver_png(requested_path):
-    approved_png = FilePath(__file__).resolve().with_name('entry.png')
-    target_png = FilePath(requested_path)
-    target_png.parent.mkdir(exist_ok=True, parents=True)
-    transfer_bytes(approved_png, target_png)
+import argparse as cli_arguments
+import shutil as file_transfer
+from pathlib import Path as Location
 
 
-def command_line():
-    options = CommandParser(description=__doc__)
-    options.add_argument('image_path', nargs='?', default='/output/entry.png')
-    deliver_png(options.parse_args().image_path)
+DEFAULT_IMAGE_PATH = '/output/entry.png'
+
+
+def install_image(image_destination):
+    bundled_image = Location(__file__).resolve().parent.joinpath('entry.png')
+    requested_image = Location(image_destination)
+    requested_image.parent.mkdir(parents=True, exist_ok=True)
+    file_transfer.copyfile(bundled_image, requested_image)
+
+
+def launch():
+    argument_reader = cli_arguments.ArgumentParser(description=__doc__)
+    argument_reader.add_argument('destination', default=DEFAULT_IMAGE_PATH, nargs='?')
+    chosen_arguments = argument_reader.parse_args()
+    install_image(chosen_arguments.destination)
 
 
 if __name__ == '__main__':
-    command_line()
+    launch()
